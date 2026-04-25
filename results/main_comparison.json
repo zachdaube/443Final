@@ -1,0 +1,87 @@
+{
+  "tfidf_logreg": {
+    "model": "tfidf_logreg",
+    "phrasebank_test": {
+      "accuracy": 0.8529411764705882,
+      "macro_f1": 0.7840524858774375,
+      "per_class": {
+        "negative": {
+          "precision": 0.9259259259259259,
+          "recall": 0.5434782608695652,
+          "f1": 0.684931506849315
+        },
+        "neutral": {
+          "precision": 0.8613445378151261,
+          "recall": 0.9808612440191388,
+          "f1": 0.9172259507829977
+        },
+        "positive": {
+          "precision": 0.8,
+          "recall": 0.7058823529411765,
+          "f1": 0.75
+        }
+      },
+      "confusion_matrix": [
+        [
+          25,
+          9,
+          12
+        ],
+        [
+          1,
+          205,
+          3
+        ],
+        [
+          1,
+          24,
+          60
+        ]
+      ],
+      "num_examples": 340,
+      "inference_seconds": 0.0007,
+      "cost_per_1k": 0.0
+    },
+    "twitter_ood": {
+      "accuracy": 0.663,
+      "macro_f1": 0.2991584281906862,
+      "per_class": {
+        "negative": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "neutral": {
+          "precision": 0.6639511201629328,
+          "recall": 0.9939024390243902,
+          "f1": 0.796092796092796
+        },
+        "positive": {
+          "precision": 0.6111111111111112,
+          "recall": 0.05527638190954774,
+          "f1": 0.10138248847926268
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          142,
+          3
+        ],
+        [
+          0,
+          652,
+          4
+        ],
+        [
+          0,
+          188,
+          11
+        ]
+      ],
+      "num_examples": 1000,
+      "inference_seconds": 0.0004,
+      "cost_per_1k": 0.0
+    }
+  }
+}
